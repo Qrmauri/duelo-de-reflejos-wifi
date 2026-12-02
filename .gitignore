@@ -1,0 +1,27 @@
+# Configuración y secretos
+config.py
+key.pem
+cert.pem
+intermediario_cert.pem
+registro.log
+arduino_secrets.h
+.venv/
+__pycache__/
+*.pyc
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+
+tablero_config.h
+
+# Archivos locales adicionales
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.apk
+*.aab
+*.log

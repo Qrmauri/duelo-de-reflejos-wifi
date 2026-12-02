@@ -1,0 +1,5 @@
+#pragma once
+#define SECRET_SSID "NOMBRE-RED-PRACTICA"
+#define SECRET_PASS "CLAVE-RED-PRACTICA"
+#define BOTON_1 2
+#define BOTON_2 3
